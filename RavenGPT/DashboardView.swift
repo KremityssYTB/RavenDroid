@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct DashboardView: View {
     @State private var selectedTab = 0
@@ -91,8 +92,7 @@ struct DashboardView: View {
     private var heroCard: some View {
         VStack(alignment: .leading, spacing: 12) {
             Text("FIELD CONFIGURATION").font(.system(size: 10, weight: .bold, design: .monospaced)).foregroundStyle(.white.opacity(0.55))
-            Text("CONTROL YOUR
-SETUP. NOT THE GAME.").font(.system(size: 27, weight: .black, design: .rounded)).tracking(0.5)
+            Text("CONTROL YOUR\nSETUP. NOT THE GAME.").font(.system(size: 27, weight: .black, design: .rounded)).tracking(0.5)
             Text("Practice profiles • visual settings • device status").font(.system(size: 11, design: .monospaced)).foregroundStyle(.white.opacity(0.55))
         }.frame(maxWidth: .infinity, alignment: .leading).padding(20)
             .background(LinearGradient(colors: [Color.white.opacity(0.14), Color.white.opacity(0.035)], startPoint: .topLeading, endPoint: .bottomTrailing))
