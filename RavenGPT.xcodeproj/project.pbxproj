@@ -1,0 +1,29 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  A00000000000000000000001 = {isa = PBXProject; attributes = {LastUpgradeCheck = 1600;}; buildConfigurationList = A00000000000000000000010; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; mainGroup = A00000000000000000000002; productRefGroup = A00000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (A00000000000000000000003,);};
+  A00000000000000000000002 = {isa = PBXGroup; children = (A00000000000000000000005, A00000000000000000000006, A00000000000000000000004); sourceTree = "<group>";};
+  A00000000000000000000004 = {isa = PBXGroup; children = (A00000000000000000000007,); name = Products; sourceTree = "<group>";};
+  A00000000000000000000005 = {isa = PBXGroup; children = (A00000000000000000000008, A00000000000000000000009); path = RavenGPT; sourceTree = "<group>";};
+  A00000000000000000000006 = {isa = PBXGroup; children = (); name = Frameworks; sourceTree = "<group>";};
+  A00000000000000000000007 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RavenGPT.app; sourceTree = BUILT_PRODUCTS_DIR;};
+  A00000000000000000000008 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RavenGPTApp.swift; sourceTree = "<group>";};
+  A00000000000000000000009 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>";};
+  A00000000000000000000011 = {isa = PBXBuildFile; fileRef = A00000000000000000000008;};
+  A00000000000000000000012 = {isa = PBXBuildFile; fileRef = A00000000000000000000009;};
+  A00000000000000000000013 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000011, A00000000000000000000012,); runOnlyForDeploymentPostprocessing = 0;};
+  A00000000000000000000014 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+  A00000000000000000000015 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+  A00000000000000000000016 = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000017; buildPhases = (A00000000000000000000013, A00000000000000000000014, A00000000000000000000015,); buildRules = (); dependencies = (); name = RavenGPT; productName = RavenGPT; productReference = A00000000000000000000007; productType = "com.apple.product-type.application";};
+  A00000000000000000000010 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000018, A00000000000000000000019,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+  A00000000000000000000017 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000020, A00000000000000000000021,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+  A00000000000000000000018 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug;};
+  A00000000000000000000019 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release;};
+  A00000000000000000000020 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.kremityss.ravengpt; PRODUCT_NAME = RavenGPT; INFOPLIST_KEY_CFBundleDisplayName = "RAVEN GPT"; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug;};
+  A00000000000000000000021 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.kremityss.ravengpt; PRODUCT_NAME = RavenGPT; INFOPLIST_KEY_CFBundleDisplayName = "RAVEN GPT"; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release;};
+ };
+ rootObject = A00000000000000000000001;
+}
