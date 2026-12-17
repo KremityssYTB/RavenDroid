@@ -1,19 +1,44 @@
 name: iOS Build
+
 on:
   push:
     branches: [ main ]
   workflow_dispatch:
+
+concurrency:
+  group: ravengpt-ios-build
+  cancel-in-progress: false
+
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-latest
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - name: Select Xcode
-        run: sudo xcode-select -s /Applications/Xcode.app
-      - name: Build iOS Simulator
-        run: xcodebuild -project RavenGPT.xcodeproj -scheme RavenGPT -sdk iphonesimulator -configuration Debug -derivedDataPath build CODE_SIGNING_ALLOWED=NO
-      - name: Upload app build
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version and available schemes
+        run: |
+          xcodebuild -version
+          xcodebuild -list -project RavenGPT.xcodeproj
+
+      - name: Build iOS Simulator app
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project RavenGPT.xcodeproj \
+            -scheme RavenGPT \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log
+
+      - name: Upload build output and diagnostic log
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: RavenGPT-iOS-Simulator
-          path: build/Build/Products/Debug-iphonesimulator/RavenGPT.app
+          name: RavenGPT-build-output
+          path: |
+            build/Build/Products/Debug-iphonesimulator/RavenGPT.app
+            build.log
+          if-no-files-found: warn
